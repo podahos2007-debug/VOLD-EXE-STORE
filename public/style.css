@@ -160,3 +160,6 @@ img {
     padding: 16px;
   }
 }
+
+
+.order-pending-notice{padding:18px;margin:12px 0;background:#3d2d0d;border:1px solid #b58a2b;border-radius:12px;color:#ffe6a6;font-size:15px;font-weight:800;line-height:1.9}.track-order-link{display:block;margin-top:12px;color:#dfb8ff;text-decoration:underline;font-weight:800}#status strong{display:block;margin-top:8px;color:#fff}
